@@ -32,7 +32,7 @@ npm.cmd run dev
 Open the URL printed by Vite, usually:
 
 ```text
-http://127.0.0.1:5173
+http://127.0.0.1:5174
 ```
 
 ## Build Check
@@ -52,3 +52,5 @@ npm.cmd run build
 7. Increase the adaptive timeout slider to 4000ms or higher to show how a high-latency channel can avoid false alarms.
 8. Click `Traffic Burst` to increase ping-pong overhead and see response latency rise.
 9. Use `Reset Lab` to return to the initial healthy state.
+
+
